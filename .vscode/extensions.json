@@ -1,5 +1,7 @@
 {
     "recommendations": [
-        "ebicochineal.select-highlight-cochineal-color"
+        "myml.vscode-markdown-plantuml-preview",
+        "esbenp.prettier-vscode",
+        "jebbs.plantuml"
     ]
 }
